@@ -362,7 +362,6 @@ footer {
 }
 .brands{
     width: 286px;
-    margin-right: 100px;
 }
 .brands span{
     font-size: 18px;
@@ -405,20 +404,32 @@ footer {
     border: none;
     cursor: pointer;
 }
-@media screen and (max-width:740px) {
+@media screen and (max-width:760px) {
     .text{
         width: 60%;
-        font-size: 18px;
+        font-size: 16px;
         left: 40px;
+    }
+    .logo{
+        font-size: 22px;
+    }
+    .signin{
+        padding: 8px 12px;
     }
     header{
         padding-inline: 26px;
     }
     .search-btn input{
-        width: 240px;
+        width: 260px;
     }
     h2{
         font-size: 28px;
+    }
+    .search-btn input:focus{
+        width: 360px;
+    }
+    .hero img{
+        height: 75vh;
     }
     .col-img h4{
         font-size: 24px;
@@ -435,13 +446,105 @@ footer {
         margin-inline: 30px;
         display: flex;
         flex-direction: column;
-
+        align-items: center;
     }
     .card{
-        width: 100%;
+        width: 90%;
     }
     .column-container{
         flex-direction: column;
         align-items: center;
+    }
+    .btn {
+        padding: 6px 14px;
+        border-radius: 10px;
+    }
+}
+@media screen and (max-width:560px){
+    .hero img{
+        height: 50vh;
+    }
+    .search-btn input{
+        font-size: 14px;
+    }
+    .search-btn i{
+        font-size: 14px;
+    }
+    .logo{
+        font-size: 16px;
+    }
+    .signin{
+        font-size: 14px;
+        padding: 6px 8px;
+        border-radius: 8px;
+    }
+    .text h1{
+        font-size: 24px;
+    }
+    h2{
+        font-size: 22px;
+    }
+    .col-img h4{
+        font-size: 16px;
+    }
+    header{
+        height: 50px;
+    }
+    .buttons{
+        column-gap: 12px;
+        row-gap: 12px;
+    }
+    .text{
+        font-size: 14px;
+        left: 30px;
+        row-gap: 12px;
+    }
+    .search-container{
+        margin: 40px 0;
+    }
+    .popular-catogaries{
+        margin-bottom: 40px;
+    }
+    .restaurants{
+        margin-bottom: 40px;
+    }
+    .testimonial-box-container{
+        margin-bottom: 40px;
+    }
+    .restro-name{
+        font-size: 16px;
+    }
+    .menu{
+        font-size: 16px;
+    }
+    .column span{
+        font-size: 16px;
+    }
+    .column p{
+        font-size: 16px;
+    }
+    .col-heading{
+        font-size: 18px;
+    }
+}
+@media screen and (max-width:420px){
+    .hero img{
+        height: 35vh;
+    }
+    h2{
+        font-size: 18px;
+    }
+    .logo{
+        font-size: 16px;
+    }
+    .signin{
+        font-size: 14px;
+    }
+
+    .text h1{
+        font-size: 16px;
+    }
+    .search-btn input:focus{
+        width: 320px;
     }
 }
